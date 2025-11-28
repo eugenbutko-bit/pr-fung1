@@ -1,0 +1,17 @@
+# Ignoriert Log dateien
+*.log
+
+#Ignoriert Ordner mit temporären dateien
+/tmp
+
+# Ignoriert build artifakte
+/build
+
+# Ignoeirt node module
+/node_modules
+
+# Ignoriert von IDEA erzeute dateien, in dem Fall von Visual Code
+.vscode
+
+# Ignoert von Windows erzegte Dateien
+Thumbs.db
